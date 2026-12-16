@@ -234,7 +234,7 @@
 
 <div align="center">
 
-<img height="185em" src="https://github-readme-stats.vercel.app/api?username=Manaskr7&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&border_color=30363d&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=8b949e&border_radius=12" alt="Manaskr7 GitHub Stats"/>
+<img height="185em" src="https://github-readme-stats.vercel.app/api?username=Manaskr7&show_icons=true&locale=en&theme=github_dark&count_private=true&border_color=30363d&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=8b949e&border_radius=12" alt="Manaskr7 GitHub Stats"/>
 &nbsp;
 <img src="https://streak-stats.demolab.com?user=Manaskr7&theme=github-dark-blue&border=30363d&background=0d1117&ring=58a6ff&fire=ff6b6b&currStreakLabel=58a6ff&sideLabels=8b949e&dates=8b949e&border_radius=12" alt="Manaskr7 GitHub Streak"/>
 
