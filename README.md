@@ -14,32 +14,15 @@
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-## ✨ About Me
+### 👨‍💻 About Me
 
-<table border="0">
-<tr>
-<td width="55%" valign="top">
-
-### Hi there! 👋 I'm **Manas Kumar**
-
-A passionate **Full-Stack Developer, Security &amp; AI/ML Enthusiast** from **India** 🇮🇳 who loves building real-world, production-grade digital products.
-
-- 🛡️ &nbsp; Currently building **ShieldScope** — a unified Web, API &amp; Cloud Security Assessment platform
-- 🌐 &nbsp; Building **full-stack web &amp; mobile apps** (MERN, TypeScript, React Native / Expo, Socket.IO)
-- 🩺 &nbsp; Worked on **Swasthya Sahayak** (AI healthcare chatbot) &amp; **Unified Healthcare Auth Platform**
-- 🛰️ &nbsp; Exploring **ORBITGUARD** (orbital conjunction analysis), **PyTorch** computer vision &amp; **OCI automation**
-- 🌱 &nbsp; Deepening my skills in **Cyber Security**, **Cloud Security** &amp; **Scalable Backend Architecture**
-- 🤝 &nbsp; Always open to **collaborate** on exciting Full-Stack, Security &amp; AI projects
-- 📫 &nbsp; Reach me at **Manaskr1234567@gmail.com**
-
-</td>
-<td width="45%" align="center" valign="top">
-
-<img src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" width="320" alt="coding gif"/>
-
-</td>
-</tr>
-</table>
+- 🛡️ Currently building **ShieldScope** — a unified Web, API &amp; Cloud Security Assessment and Vulnerability Management Platform (MERN + Redis/BullMQ + Python/FastAPI with OWASP ZAP, Nmap, testssl.sh, Schemathesis &amp; Prowler).
+- 🏠 Built **Rentohouse** — an end-to-end residential rental marketplace with geospatial discovery, Socket.IO real-time chat, admin moderation, and a React Native (Expo) mobile app.
+- 🏫 Built **GECWC Hostel Management System** — a collegiate residential operations platform featuring multi-stage room allotments, 3-tier mess rebate tracking, and a live 160-room occupancy grid.
+- 🩺 Worked on **Swasthya Sahayak** (AI-powered healthcare chatbot for rural &amp; semi-urban communities) and **Unified Healthcare Platform** (industrial-grade OTP + dual-JWT healthcare auth backend).
+- 🛰️ Exploring **ORBITGUARD** (space collision-risk &amp; conjunction analysis), **PyTorch** computer vision, and **cloud infrastructure automation**.
+- 🌱 Deepening my expertise in **Cyber Security**, **Cloud Security**, and **Scalable Distributed Backends**.
+- 📫 Reach me at **Manaskr1234567@gmail.com**
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
@@ -210,7 +193,7 @@ A passionate **Full-Stack Developer, Security &amp; AI/ML Enthusiast** from **In
 
 ---
 
-## 💻 Featured Projects
+### 🚀 Featured Projects
 
 | Category | Project | Highlights &amp; Tech Stack |
 | :--- | :--- | :--- |
