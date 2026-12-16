@@ -90,13 +90,24 @@
 
 ---
 
-### 📊 GitHub Analytics
+### 📊 Most Used Languages (Across All Projects)
+
+> Based on source code across all local &amp; repository projects (excluding dependencies &amp; build artifacts).
+
+| Language | Share | Distribution | Files |
+| :--- | :---: | :--- | :---: |
+| **JavaScript** | `50.6%` | `██████████░░░░░░░░░░` | 834 |
+| **HTML** | `16.7%` | `███░░░░░░░░░░░░░░░░░` | 169 |
+| **Python** *(incl. Jupyter)* | `14.3%` | `███░░░░░░░░░░░░░░░░░` | 108 |
+| **CSS** | `11.9%` | `██░░░░░░░░░░░░░░░░░░` | 144 |
+| **TypeScript** | `6.2%` | `█░░░░░░░░░░░░░░░░░░░` | 128 |
+| **PowerShell / Shell / Java** | `0.3%` | `░░░░░░░░░░░░░░░░░░░░` | 11 |
+
+---
+
+### 📈 GitHub Analytics
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Manaskr7&show_icons=true&locale=en&theme=tokyonight&hide_border=true" alt="Manaskr7 GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Manaskr7&show_icons=true&locale=en&layout=compact&theme=tokyonight&hide_border=true" alt="Manaskr7 Top Languages" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=Manaskr7&theme=tokyonight&hide_border=true" alt="Manaskr7 GitHub Streak" />
 </p>
