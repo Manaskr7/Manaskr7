@@ -1,31 +1,216 @@
-<h1 align="center">Hi 👋, I'm Manas Kumar</h1>
-<h3 align="center">Full-Stack Developer • Cyber Security &amp; AI/ML Enthusiast from India</h3>
+<div align="center">
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Manaskr7&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-  <a href="https://linkedin.com/in/manaskumar7856" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:Manaskr1234567@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Manas%20Kumar&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Full%20Stack%20%7C%20Cyber%20Security%20%7C%20AI%2FML%20Developer&descAlignY=58&descSize=18&descColor=a0c4ff" width="100%"/>
 
----
+<br/>
 
-### 👨‍💻 About Me
+![Profile Views](https://komarev.com/ghpvc/?username=Manaskr7&color=58a6ff&style=for-the-badge&label=PROFILE+VIEWS)
+![Open Source Love](https://img.shields.io/badge/Open%20Source-%E2%9D%A4-red?style=for-the-badge)
+![Made in India](https://img.shields.io/badge/Made%20in-India%20🇮🇳-orange?style=for-the-badge)
 
-- 🛡️ Currently building **ShieldScope** — a unified Web, API &amp; Cloud Security Assessment and Vulnerability Management Platform (MERN + Redis/BullMQ + Python/FastAPI with OWASP ZAP, Nmap, testssl.sh, Schemathesis &amp; Prowler).
-- 🏠 Built **Rentohouse** — an end-to-end residential rental marketplace with geospatial discovery, Socket.IO real-time chat, admin moderation, and a React Native (Expo) mobile app.
-- 🏫 Built **GECWC Hostel Management System** — a collegiate residential operations platform featuring multi-stage room allotments, 3-tier mess rebate tracking, and a live 160-room occupancy grid.
-- 🩺 Worked on **Swasthya Sahayak** (AI-powered healthcare chatbot for rural &amp; semi-urban communities) and **Unified Healthcare Platform** (industrial-grade OTP + dual-JWT healthcare auth backend).
-- 🛰️ Exploring **ORBITGUARD** (space collision-risk &amp; conjunction analysis), **PyTorch** computer vision, and **cloud infrastructure automation**.
-- 🌱 Deepening my expertise in **Cyber Security**, **Cloud Security**, and **Scalable Distributed Backends**.
-- 📫 Reach me at **Manaskr1234567@gmail.com**
+</div>
 
 ---
 
-### 🚀 Featured Projects
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+## ✨ About Me
+
+<table border="0">
+<tr>
+<td width="55%" valign="top">
+
+### Hi there! 👋 I'm **Manas Kumar**
+
+A passionate **Full-Stack Developer, Security &amp; AI/ML Enthusiast** from **India** 🇮🇳 who loves building real-world, production-grade digital products.
+
+- 🛡️ &nbsp; Currently building **ShieldScope** — a unified Web, API &amp; Cloud Security Assessment platform
+- 🌐 &nbsp; Building **full-stack web &amp; mobile apps** (MERN, TypeScript, React Native / Expo, Socket.IO)
+- 🩺 &nbsp; Worked on **Swasthya Sahayak** (AI healthcare chatbot) &amp; **Unified Healthcare Auth Platform**
+- 🛰️ &nbsp; Exploring **ORBITGUARD** (orbital conjunction analysis), **PyTorch** computer vision &amp; **OCI automation**
+- 🌱 &nbsp; Deepening my skills in **Cyber Security**, **Cloud Security** &amp; **Scalable Backend Architecture**
+- 🤝 &nbsp; Always open to **collaborate** on exciting Full-Stack, Security &amp; AI projects
+- 📫 &nbsp; Reach me at **Manaskr1234567@gmail.com**
+
+</td>
+<td width="45%" align="center" valign="top">
+
+<img src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" width="320" alt="coding gif"/>
+
+</td>
+</tr>
+</table>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+---
+
+## 🛠️ Complete Tech Arsenal
+
+<div align="center">
+
+### 🌐 Frontend &amp; Mobile Development
+
+<table>
+<tr>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=js" width="45" height="45"/><br/>
+<sub><b>JavaScript</b></sub>
+</td>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=ts" width="45" height="45"/><br/>
+<sub><b>TypeScript</b></sub>
+</td>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=react" width="45" height="45"/><br/>
+<sub><b>React / RN</b></sub>
+</td>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=vite" width="45" height="45"/><br/>
+<sub><b>Vite</b></sub>
+</td>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=html" width="45" height="45"/><br/>
+<sub><b>HTML5</b></sub>
+</td>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=css" width="45" height="45"/><br/>
+<sub><b>CSS3</b></sub>
+</td>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=tailwind" width="45" height="45"/><br/>
+<sub><b>Tailwind</b></sub>
+</td>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=bootstrap" width="45" height="45"/><br/>
+<sub><b>Bootstrap</b></sub>
+</td>
+</tr>
+</table>
+
+---
+
+### ⚙️ Backend, Databases &amp; Languages
+
+<table>
+<tr>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=nodejs" width="45" height="45"/><br/>
+<sub><b>Node.js</b></sub>
+</td>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=express" width="45" height="45"/><br/>
+<sub><b>Express.js</b></sub>
+</td>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=python" width="45" height="45"/><br/>
+<sub><b>Python</b></sub>
+</td>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=fastapi" width="45" height="45"/><br/>
+<sub><b>FastAPI</b></sub>
+</td>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=mongodb" width="45" height="45"/><br/>
+<sub><b>MongoDB</b></sub>
+</td>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=redis" width="45" height="45"/><br/>
+<sub><b>Redis</b></sub>
+</td>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=c" width="45" height="45"/><br/>
+<sub><b>C</b></sub>
+</td>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=cpp" width="45" height="45"/><br/>
+<sub><b>C++</b></sub>
+</td>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=java" width="45" height="45"/><br/>
+<sub><b>Java</b></sub>
+</td>
+</tr>
+</table>
+
+---
+
+### 🤖 AI / ML &amp; DevOps / Tools
+
+<table>
+<tr>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=pytorch" width="45" height="45"/><br/>
+<sub><b>PyTorch</b></sub>
+</td>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=docker" width="45" height="45"/><br/>
+<sub><b>Docker</b></sub>
+</td>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=nginx" width="45" height="45"/><br/>
+<sub><b>Nginx</b></sub>
+</td>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=linux" width="45" height="45"/><br/>
+<sub><b>Linux</b></sub>
+</td>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=git" width="45" height="45"/><br/>
+<sub><b>Git</b></sub>
+</td>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=postman" width="45" height="45"/><br/>
+<sub><b>Postman</b></sub>
+</td>
+<td align="center" width="90">
+<img src="https://skillicons.dev/icons?i=vscode" width="45" height="45"/><br/>
+<sub><b>VS Code</b></sub>
+</td>
+</tr>
+</table>
+
+</div>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+---
+
+## 🚀 What I Specialize In
+
+<div align="center">
+
+---
+
+### 🌐 Full-Stack Web &amp; Mobile — MERN + TypeScript
+
+<img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,ts,tailwind" />
+
+> Building end-to-end applications — from responsive **React &amp; Vite** interfaces and **React Native (Expo)** mobile apps to real-time **Socket.IO** backends with **MongoDB, Redis &amp; Express**.
+
+---
+
+### 🔐 Cyber Security &amp; Cloud Automation
+
+<img src="https://skillicons.dev/icons?i=linux,bash,docker,nginx,python,fastapi" />
+
+> Designing **ShieldScope** for automated Web, API &amp; Cloud vulnerability scanning (**OWASP ZAP, Nmap, testssl.sh, Schemathesis, Prowler**) alongside **Oracle Cloud (OCI)** infrastructure automation.
+
+---
+
+### 🤖 Artificial Intelligence &amp; Deep Learning
+
+<img src="https://skillicons.dev/icons?i=pytorch,python,fastapi" />
+
+> Training **ResNet-50** computer vision models for medical imaging (**Eye Disease Classifier**), building AI healthcare assistants (**Swasthya Sahayak**), and crafting AI career tools (**ResumeForge AI &amp; Tailored**).
+
+---
+
+</div>
+
+---
+
+## 💻 Featured Projects
 
 | Category | Project | Highlights &amp; Tech Stack |
 | :--- | :--- | :--- |
@@ -43,56 +228,11 @@
 
 ---
 
-### 🛠️ Languages &amp; Tools
+## 📊 Most Used Languages (Across All Projects)
 
-**Languages**
-<p align="left">
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="40" height="40"/></a>
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/></a>
-  <a href="https://www.java.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" height="40"/></a>
-  <a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/></a>
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40"/></a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="40" height="40"/></a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="40" height="40"/></a>
-</p>
+> Measured across all local &amp; repository source files (excluding dependencies &amp; build artifacts).
 
-**Frameworks, Databases &amp; DevOps**
-<p align="left">
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="React" width="40" height="40"/></a>
-  <a href="https://vitejs.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vitejs/vitejs-original.svg" alt="Vite" width="40" height="40"/></a>
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" width="40" height="40"/></a>
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="Node.js" width="40" height="40"/></a>
-  <a href="https://expressjs.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="Express" width="40" height="40"/></a>
-  <a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="40" height="40"/></a>
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="MongoDB" width="40" height="40"/></a>
-  <a href="https://redis.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="Redis" width="40" height="40"/></a>
-  <a href="https://pytorch.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="40" height="40"/></a>
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker" width="40" height="40"/></a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" height="40"/></a>
-</p>
-
----
-
-### 🤝 Connect with Me
-
-<p align="left">
-  <a href="https://linkedin.com/in/manaskumar7856" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:Manaskr1234567@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://github.com/Manaskr7" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
-
----
-
-### 📊 Most Used Languages (Across All Projects)
-
-> Based on source code across all local &amp; repository projects (excluding dependencies &amp; build artifacts).
+<div align="center">
 
 | Language | Share | Distribution | Files |
 | :--- | :---: | :--- | :---: |
@@ -103,11 +243,59 @@
 | **TypeScript** | `6.2%` | `█░░░░░░░░░░░░░░░░░░░` | 128 |
 | **PowerShell / Shell / Java** | `0.3%` | `░░░░░░░░░░░░░░░░░░░░` | 11 |
 
+</div>
+
 ---
 
-### 📈 GitHub Analytics
+## 📈 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Manaskr7&show_icons=true&locale=en&theme=tokyonight&hide_border=true" alt="Manaskr7 GitHub Stats" />
-  <img src="https://streak-stats.demolab.com?user=Manaskr7&theme=tokyonight&hide_border=true" alt="Manaskr7 GitHub Streak" />
-</p>
+<div align="center">
+
+<img height="185em" src="https://github-readme-stats.vercel.app/api?username=Manaskr7&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&border_color=30363d&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=8b949e&border_radius=12" alt="Manaskr7 GitHub Stats"/>
+&nbsp;
+<img src="https://streak-stats.demolab.com?user=Manaskr7&theme=github-dark-blue&border=30363d&background=0d1117&ring=58a6ff&fire=ff6b6b&currStreakLabel=58a6ff&sideLabels=8b949e&dates=8b949e&border_radius=12" alt="Manaskr7 GitHub Streak"/>
+
+</div>
+
+---
+
+## 🎯 What I'm Up To
+
+<div align="center">
+
+| | |
+|:---|:---|
+| 🔭 **Building** | **ShieldScope** (Security Platform) &amp; scalable MERN + Python systems |
+| 🌱 **Exploring** | Cyber Security, Cloud Security (OCI/AWS) &amp; Deep Learning |
+| 🧠 **Sharpening** | System Design, API Security &amp; Problem Solving in C++ / Python |
+| 👯 **Open To** | Collaborating on Full-Stack, Security &amp; AI/ML projects |
+| 💬 **Ask Me About** | JavaScript, TypeScript, React, Node.js, Python, FastAPI, MongoDB |
+| ⚡ **Fun Fact** | Building automation scripts so I never have to do repetitive tasks twice 🚀 |
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/manaskumar7856)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Manaskr1234567@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Manaskr7)
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Dev Quote"/>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling" width="100%"/>
+
+**✨ Thanks for visiting! Drop a ⭐ if you find my work interesting!**
+
+</div>
